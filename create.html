@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Post - TechBlog</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">✍️ TechBlog</a>
+            <button class="mobile-toggle" id="mobileToggle">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="blogs.html">All Blogs</a></li>
+                <li><a href="create.html">Create Post</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="theme-toggle" id="themeToggle">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Create Post Form -->
+    <section class="create-post-section">
+        <div class="container">
+            <h1>Create New Blog Post</h1>
+            
+            <form class="create-post-form" id="createPostForm">
+                <div class="form-group">
+                    <label for="postTitle">Post Title *</label>
+                    <input type="text" id="postTitleInput" placeholder="Enter an engaging title" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="postCategory">Category *</label>
+                    <select id="postCategory" required>
+                        <option value="">Select a category</option>
+                        <option value="Technology">Technology</option>
+                        <option value="AI">AI</option>
+                        <option value="Lifestyle">Lifestyle</option>
+                        <option value="Travel">Travel</option>
+                        <option value="Design">Design</option>
+                        <option value="Business">Business</option>
+                        <option value="Photography">Photography</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="postAuthor">Author Name *</label>
+                    <input type="text" id="postAuthor" placeholder="Your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="postImage">Cover Image URL *</label>
+                    <input type="url" id="postImage" placeholder="https://example.com/image.jpg" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="postExcerpt">Short Excerpt *</label>
+                    <textarea id="postExcerpt" rows="3" placeholder="Write a brief description (150-200 characters)" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="postContent">Full Content *</label>
+                    <textarea id="postContent" rows="10" placeholder="Write your blog post content here..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="postTags">Tags (comma separated)</label>
+                    <input type="text" id="postTags" placeholder="e.g., JavaScript, Web Development, Tutorial">
+                </div>
+
+                <div class="form-group">
+                    <label for="postReadTime">Reading Time (minutes) *</label>
+                    <input type="number" id="postReadTime" min="1" max="60" value="5" required>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-submit">Publish Post</button>
+                    <button type="button" class="btn-preview" onclick="blog.previewPost()">Preview</button>
+                    <button type="reset" class="btn-reset">Reset</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Preview Modal -->
+    <div class="modal" id="previewModal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="blog.closePreview()">&times;</span>
+            <h2>Post Preview</h2>
+            <div id="previewContent"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 TechBlog. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

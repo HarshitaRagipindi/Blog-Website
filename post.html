@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Post - TechBlog</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Reading Progress Bar -->
+    <div class="reading-progress"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">✍️ TechBlog</a>
+            <button class="mobile-toggle" id="mobileToggle">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="blogs.html">All Blogs</a></li>
+                <li><a href="create.html">Create Post</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="theme-toggle" id="themeToggle">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Post Header -->
+    <div class="container">
+        <article class="post-header">
+            <h1 class="post-title" id="postTitle">Blog Post Title</h1>
+            <div class="post-meta">
+                <span>By <strong id="postAuthor">Author</strong></span>
+                <span>•</span>
+                <span id="postDate">Date</span>
+                <span>•</span>
+                <span id="postReadTime">5 min read</span>
+            </div>
+        </article>
+
+        <!-- Post Image -->
+        <img src="" alt="Post" class="post-image" id="postImage">
+
+        <!-- Post Content -->
+        <article class="post-content" id="postContent">
+            <!-- Content will be loaded here -->
+        </article>
+
+        <!-- Tags -->
+        <div class="post-tags" id="postTags">
+            <!-- Tags will be loaded here -->
+        </div>
+
+        <!-- Social Share -->
+        <div class="social-share">
+            <h3>Share this post:</h3>
+            <button class="share-btn">📘 Facebook</button>
+            <button class="share-btn">🐦 Twitter</button>
+            <button class="share-btn">💼 LinkedIn</button>
+            <button class="share-btn">📧 Email</button>
+        </div>
+
+        <!-- Author Bio -->
+        <div class="author-bio">
+            <img src="" alt="Author" class="author-bio-avatar" id="authorAvatar">
+            <div class="author-bio-info">
+                <h3 id="authorName">Author Name</h3>
+                <p id="authorBio">Author bio will be loaded here.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="newsletter">
+                <h3>Subscribe to our Newsletter</h3>
+                <p>Get the latest posts delivered right to your inbox</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            <p>&copy; 2024 TechBlog. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
